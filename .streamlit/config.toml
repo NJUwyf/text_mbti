@@ -1,0 +1,29 @@
+[theme]
+# 主色调（按钮、强调色）
+primaryColor = "#5D3FD3"      # 紫色调，契合 MBTI 主题
+# 背景色
+backgroundColor = "#F8F9FA"    # 浅灰白
+# 次背景色（用于侧边栏、卡片等）
+secondaryBackgroundColor = "#FFFFFF"
+# 文字颜色
+textColor = "#1E1E2F"
+# 字体
+font = "sans serif"
+
+[server]
+# 启用 XSRF 保护（默认开启，显式写一下）
+enableXsrfProtection = true
+# 启用 CORS（部署到云端通常需要）
+enableCORS = true
+
+[browser]
+# 浏览器标签页图标会自动使用 page_icon
+gatherUsageStats = false   # 关闭匿名使用统计
+
+[runner]
+# 启用错误跟踪（调试用）
+installTracer = false
+
+[ui]
+# 隐藏“Deploy”按钮（免费部署时可选）
+hideDeployButton = true
